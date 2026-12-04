@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+lightgbm
+xgboost
+streamlit
+joblib
+jupyter
+nbformat
