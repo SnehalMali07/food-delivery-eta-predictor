@@ -1,0 +1,17 @@
+{
+  "Linear Regression": {
+    "MAE": 4.7389,
+    "RMSE": 5.9177,
+    "R2": 0.6076
+  },
+  "LightGBM (default)": {
+    "MAE": 3.0193,
+    "RMSE": 3.7353,
+    "R2": 0.8436
+  },
+  "LightGBM (tuned)": {
+    "MAE": 3.0142,
+    "RMSE": 3.7291,
+    "R2": 0.8442
+  }
+}

@@ -1,0 +1,18 @@
+[
+  "distance_km",
+  "hour_sin",
+  "hour_cos",
+  "is_rush_hour",
+  "order_volume",
+  "multiple_deliveries",
+  "Vehicle_condition",
+  "Delivery_person_Age",
+  "Delivery_person_Ratings",
+  "day_of_week",
+  "Weather_conditions",
+  "Road_traffic_density",
+  "Type_of_vehicle",
+  "Type_of_order",
+  "Festival",
+  "City"
+]
